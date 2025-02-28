@@ -40,7 +40,7 @@ deploy:
     - apk add --update --no-cache curl py-pip
   script:
     - pip install awscli
-    - aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin $EC || exit 1  # Login to ECR (exit on failure)
-    - docker build -t leonardeshun/cloud_week_five . || exit 1    # Build image (exit on failure)
-    - docker tag leonardeshun/cloud_week_five:latest $ECR || exit 1   # Tag image (exit on failure)
-    - docker push $ECR || exit 1    # Push image (exit on failure)
+    - aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 588738590596.dkr.ecr.us-east-1.amazonaws.com   || exit 1  # Login to ECR (exit on failure)
+    - docker build -t test .   || exit 1    # Build image (exit on failure)
+    - docker tag test:latest 588738590596.dkr.ecr.us-east-1.amazonaws.com/test:latest || exit 1   # Tag image (exit on failure)
+    - docker push 588738590596.dkr.ecr.us-east-1.amazonaws.com/test:latest  || exit 1    # Push image (exit on failure)

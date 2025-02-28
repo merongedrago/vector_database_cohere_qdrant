@@ -1,0 +1,12 @@
+[package]
+name = "meron_gedrago_mini_project_5"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+lambda_http = { version = "0.10.0", features = ["apigw_http"] }
+qdrant-client = "1.8.0"
+reqwest = { version = "0.11.23", features = ["json", "rustls-tls"],  default-features = false }
+serde = "1.0.147"
+serde_json = "1.0.114"
+tokio = { version = "1", features = ["full"] }

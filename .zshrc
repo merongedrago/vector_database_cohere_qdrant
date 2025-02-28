@@ -1,0 +1,9 @@
+export CC=clang
+export CXX=clang++
+export AR=$(brew --prefix llvm)/bin/llvm-ar
+export RANLIB=$(brew --prefix llvm)/bin/llvm-ranlib
+export LDFLAGS="-L$(brew --prefix llvm)/lib"
+export CPPFLAGS="-I$(brew --prefix llvm)/include"
+export OPENSSL_DIR=$(brew --prefix openssl)
+export PKG_CONFIG_PATH=$OPENSSL_DIR/lib/pkgconfig
+export PATH=$OPENSSL_DIR/bin:$PATH

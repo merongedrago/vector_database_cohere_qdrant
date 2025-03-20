@@ -19,6 +19,8 @@
 ```
 ## [Link to API](https://rrqhs4d2ed.execute-api.us-east-1.amazonaws.com/test_stage_1/mg_resource) 
 
+## Link to Youtube Video 
+
 ## Purpose of the project 
 
 This project covers few things below:

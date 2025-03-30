@@ -19,7 +19,7 @@
 ```
 ## [Link to API](https://rrqhs4d2ed.execute-api.us-east-1.amazonaws.com/test_stage_1/mg_resource) 
 
-## Link to Youtube Video 
+## [Link to Youtube Video](https://youtu.be/hFEYQHfzwho)
 
 ## Purpose of the project 
 
